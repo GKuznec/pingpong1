@@ -10,7 +10,6 @@ font = pygame.font.Font(None, 48)
 font2 = pygame.font.Font(None,64)
 velocity = [3.5, 3.5]
 running = True
-
 pos2 = [20,0]
 vel = [0,5]
 pos3 = [760,0]
